@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>No-code Form</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <nav>
+        <h1>No-Code Dynamic Forms</h1>
+    </nav>
+    <div class="form-heading-div" id="user-form-heading">
+        <!-- <h2 class="form-heading">Only For Admin</h2> -->
+    </div>
+    <div class="form-container">
+        <form id="myForm">
+            <!-- <div class="field half">
+                <label>Full Name</label>
+                <input type="text" id="fullName" placeholder="Enter your name">
+            </div>
+
+            <div class="field half">
+                <label>Email</label>
+                <input type="email" id="email" placeholder="Enter your email">
+            </div>
+
+            <div class="field half">
+                <label>Contact</label>
+                <input type="tel" id="contact" placeholder="Enter contact number">
+            </div>
+
+            <div class="field half">
+                <label>Select Topic</label>
+                <select id="topic">
+                    <option value="">Select</option>
+                    <option value="support">Support</option>
+                    <option value="feedback">Feedback</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label>Your Message</label>
+                <textarea id="message" placeholder="Write something..."></textarea>
+            </div>
+
+            <div class="field">
+                <label>Choose Contact Method</label>
+
+                <div class="radio-group" id="methodGroup">
+                    <label class="radio-option">
+                        <input type="radio" name="method" value="email"> Email
+                    </label>
+
+                    <label class="radio-option">
+                        <input type="radio" name="method" value="phone"> Phone
+                    </label>
+
+                    <label class="radio-option">
+                        <input type="radio" name="method" value="whatsapp"> WhatsApp
+                    </label>
+                </div>
+            </div>
+
+            <div class="field">
+                <label class="checkbox-container">
+                    <input type="checkbox" id="agree">
+                    I agree to the terms
+                </label>
+            </div>
+
+            <div class="form-actions">
+                <button type="button" class="clear-btn" id="clear">Clear</button>
+                <button type="submit" class="submit-btn">Submit</button>
+            </div> -->
+        </form>
+    </div>
+    <!-- For admin panel -->
+    <div class="form-heading-div">
+        <h2 class="form-heading" id="admin-heading">Only For Admin</h2>
+    </div>
+    <div class="admin-form-container form-container">
+
+        <form action="" id="admin-form">
+
+            <div class="field half">
+                <!-- <label></label> -->
+                <input type="text" id="admin_heading_input" placeholder="Enter Form Top Heading" required>
+            </div>
+            <br>
+            <div class="field half">
+                <label class="admin-labels">Input Label</label>
+                <input type="text" id="admin_first_input" placeholder="Input Text Label (eg. Name)">
+            </div>
+
+            <div class="field half">
+                <label class="admin-labels">Input Label</label>
+                <input type="text" id="admin_second_input" placeholder="Input Text Label (eg. Email)">
+            </div>
+
+            <div class="field half">
+                <label class="admin-labels">Input Label</label>
+                <input type="text" id="admin_third_input" placeholder="Input Text Label (eg. Contact)">
+            </div>
+
+            <div class="field half">
+                <label class="admin-labels">Textarea Label</label>
+                <input type="text" id="admin_comment_input" placeholder="Input Text Label (eg. Comment...)">
+            </div>
+
+            <div class="field half">
+                <label class="admin-labels">Drop Box Label</label>
+                <input type="text" id="admin_select_input" placeholder="Input Text Label (eg. Your Field)">
+            </div>
+
+
+            <div class="field half">
+                <label class="admin-labels">Select One (Radio Label)</label>
+                <input type="text" id="admin_radio_input" placeholder="Input Text Label (eg. Select Your City)">
+            </div>
+
+            <div class="field half">
+                <label class="admin-labels">Checkbox Label (Terms)</label>
+                <input type="text" id="admin_checkbox_input" placeholder="Input Text Label (eg. I accept terms)">
+            </div>
+
+            <input type="text" id="admin_key" placeholder="Enter Admin Key To Submit Form">
+
+            <div class="form-actions">
+                <button type="button" class="clear-btn" id="clear-admin-form">Clear</button>
+                <button type="submit" class="submit-btn">Add Form</button>
+            </div>
+
+        </form>
+    </div>
+    <script src="./javascript/index.js"></script>
+</body>
+
+</html>

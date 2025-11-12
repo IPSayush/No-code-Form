@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Responsive Form</title>
+  <style>
+
+  </style>
+</head>
+<body data-theme="dark">
+  <nav>
+    <h1>Form</h1>
+  </nav>
+
+  <main class="wrap">
+    <section class="card">
+      <div class="form-head">
+        <h2>Contact Details</h2>
+        <p>Please fill the form. Your data is saved locally (session only).</p>
+      </div>
+
+      <!-- User Interface -->
+      <form id="userForm" novalidate>
+        <!-- Full Name -->
+        <div class="field half">
+          <label for="fullName">Full Name</label>
+          <input id="fullName" name="fullName" type="text" placeholder="e.g., Ayush Batham" autocomplete="name" required>
+          <span class="hint">Enter your first and last name.</span>
+        </div>
+
+        <!-- Email -->
+        <div class="field half">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+          <span class="hint">We'll never share your email.</span>
+        </div>
+
+        <!-- Contact (Phone) -->
+        <div class="field half">
+          <label for="contact">Contact Number</label>
+          <input id="contact" name="contact" type="tel" placeholder="+91 98765 43210"
+                 pattern="^[0-9+\-\s()]{7,20}$" inputmode="tel" autocomplete="tel" required>
+          <span class="hint">Accepts digits, +, -, spaces, ()</span>
+        </div>
+
+        <!-- Select -->
+        <div class="field half">
+          <label for="topic">Topic</label>
+          <select id="topic" name="topic" required>
+            <option value="" disabled selected>Select a topic</option>
+            <option value="support">Support</option>
+            <option value="sales">Sales</option>
+            <option value="partnership">Partnership</option>
+            <option value="feedback">Feedback</option>
+          </select>
+          <span class="hint">Choose one option.</span>
+        </div>
+
+        <!-- Radio -->
+        <div class="field">
+          <label>Preferred Contact Method</label>
+          <div class="inline" role="radiogroup" aria-label="Preferred contact method">
+            <label class="inline"><input type="radio" name="contactMethod" value="email" required> Email</label>
+            <label class="inline"><input type="radio" name="contactMethod" value="phone"> Phone</label>
+            <label class="inline"><input type="radio" name="contactMethod" value="whatsapp"> WhatsApp</label>
+          </div>
+        </div>
+
+        <!-- Textarea -->
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Write your message..."></textarea>
+        </div>
+
+        <!-- Checkbox -->
+        <div class="field">
+          <div class="inline">
+            <label class="inline">
+              <input id="agree" name="agree" type="checkbox" required>
+              I agree to the Terms & Privacy.
+            </label>
+          </div>
+          <p class="note">You must agree before submitting.</p>
+        </div>
+
+        <!-- Buttons -->
+        <div class="footer-actions">
+          <button type="button" id="clearBtn" class="btn">Clear</button>
+          <button type="submit" class="btn primary">Submit</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+</body>
+</html>

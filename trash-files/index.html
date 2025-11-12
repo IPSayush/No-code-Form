@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <h1>Responsive Form</h1>
+  </nav>
+
+  <section class="form-container">
+    <form id="myForm">
+      
+      <div class="field half">
+        <label>Full Name</label>
+        <input type="text" id="fullName" placeholder="Enter your name">
+      </div>
+
+      <div class="field half">
+        <label>Email</label>
+        <input type="email" id="email" placeholder="Enter your email">
+      </div>
+
+      <div class="field half">
+        <label>Contact</label>
+        <input type="tel" id="contact" placeholder="Enter contact number">
+      </div>
+
+      <div class="field half">
+        <label>Select Topic</label>
+        <select id="topic">
+          <option value="">Select</option>
+          <option value="support">Support</option>
+          <option value="feedback">Feedback</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label>Your Message</label>
+        <textarea id="message" placeholder="Write something..."></textarea>
+      </div>
+
+      <div class="field">
+        <label>Choose Contact Method</label>
+
+        <div class="radio-group" id="methodGroup">
+          <label class="radio-option">
+            <input type="radio" name="method" value="email"> Email
+          </label>
+
+          <label class="radio-option">
+            <input type="radio" name="method" value="phone"> Phone
+          </label>
+
+          <label class="radio-option">
+            <input type="radio" name="method" value="whatsapp"> WhatsApp
+          </label>
+        </div>
+      </div>
+
+      <!-- UPDATED CHECKBOX -->
+      <div class="field">
+        <label class="checkbox-container">
+          <input type="checkbox" id="agree">
+          I agree to the terms
+        </label>
+      </div>
+
+      <div class="form-actions">
+        <button type="button" class="clear-btn" id="clear">Clear</button>
+        <button type="submit" class="submit-btn">Submit</button>
+      </div>
+
+    </form>
+  </section>
+  <!-- For admin panel -->
+   <section class="admin-form-container form-container">
+    <div class="admin-inputs">
+      
+      <div class="field half">
+        <input type="text" id="admin-first-input" placeholder="Enter Label Name">
+      </div>
+
+      <div class="field half">
+        <input type="submit" id="admin-first-input" placeholder="Enter Label Name">
+      </div>
+
+    </div>
+   </section>
+<script src="index.js"></script>
+</body>
+</html>
